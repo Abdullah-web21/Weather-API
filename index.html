@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="SearchBox">
+          <input type="text" placeholder="Enter City Name" class="inputBox" />
+          <button class="fa-solid fa-magnifying-glass" id="searchBtn"></button>
+        </div>
+      </div>
+      <div class="locationnotfound">
+        <h1>Sorry, location not found</h1>
+        <img src="assets/404.png" alt="404" />
+      </div>
+      <div class="WeatherBody">
+        <img src="assets/cloud.png" alt="weather" class="weatherImage" />
+        <div class="section">
+          <div class="weatherBox">
+            <span class="temperature">-- </span><sup>°C </sup>
+            <p class="description">Weather</p>
+          </div>
+          <div class="weatherBox">
+            <span class="feelLike">-- </span><sup>°C </sup>
+            <p class="description">Feels Like</p>
+          </div>
+        </div>
+        <div class="weatherDetail">
+          <div class="humidity">
+            <i class="fa-solid fa-droplet"></i>
+            <div class="text">
+              <span id="humidityValue">--%</span>
+              <p>Humidity</p>
+            </div>
+          </div>
+
+          <div class="wind">
+            <i class="fa-solid fa-wind"></i>
+            <div class="text">
+              <span id="windValue">--Km/H</span>
+              <p>Wind Speed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

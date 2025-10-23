@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #457b9d;
+}
+.container {
+  width: 400px;
+  min-height: min-content;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 28px;
+}
+.SearchBox {
+  width: 100%;
+  height: min-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.SearchBox input {
+  width: 84%;
+  font-size: 20px;
+  text-transform: capitalize;
+  color: black;
+  background-color: rgb(169, 197, 246);
+  padding: 12px 16px;
+  border-radius: 15px;
+}
+.SearchBox input::placeholder {
+  color: black;
+}
+.SearchBox button {
+  height: 46px;
+  width: 46px;
+  background-color: rgb(169, 197, 246);
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.3s ease;
+}
+.SearchBox button:hover {
+  color: #fff;
+  background-color: #454444;
+}
+
+.WeatherBody {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  margin-block: 20px;
+}
+.WeatherBody img {
+  width: 60%;
+}
+.section {
+  display: flex;
+  flex-direction: row;
+}
+.weatherBox {
+  margin: 20px;
+
+  text-align: center;
+}
+.weatherBox .temperature {
+  font-size: 40px;
+  font-weight: 700;
+  position: relative;
+}
+.weatherBox .temperature sup {
+  font-size: 20px;
+  position: absolute;
+  font-weight: 500;
+}
+.weatherBox .description {
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.feelLike {
+  font-size: 40px;
+  font-weight: 700;
+  position: relative;
+}
+.weatherDetail {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+.humidity {
+  display: flex;
+  flex-direction: row;
+  column-gap: 5px;
+  align-items: center;
+}
+.humidity i {
+  font-size: 26px;
+  margin: 5px;
+}
+.wind {
+  display: flex;
+  flex-direction: row;
+  column-gap: 5px;
+  align-items: center;
+}
+.wind i {
+  font-size: 26px;
+  margin: 5px;
+}
+#humidityValue {
+  font-weight: 700;
+  font-size: 20px;
+}
+#windValue {
+  font-weight: 800;
+  font-size: 20px;
+}
+.text p {
+  font-size: 18px;
+  font-weight: 600;
+}
+.locationnotfound {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+.locationnotfound img {
+  width: 80%;
+}
+.locationnotfound h1 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #454444;
+}
